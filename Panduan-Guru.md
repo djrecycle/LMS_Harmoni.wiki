@@ -1,0 +1,75 @@
+# Panduan Guru
+
+Menu guru: **Dashboard**, **Kelas & Siswa**, **Materi**, **Bank Soal**, **Kuis**, **Materi Latihan**, **Lagu Piano**, **Generator AI**, **Perangkat Ajar**, **Jadwal Guru**, **Jurnal Guru**, **Kalender Pendidikan**, **Profil**, dan **Pengaturan AI**.
+
+Akun guru baru harus disetujui Super Admin dulu. Lihat [Status akun guru](Daftar-dan-Masuk#status-akun-guru).
+
+## Dashboard
+
+Ringkasan kelas, siswa yang **belum mengerjakan** kuis, aktivitas terbaru, dan tombol pintas. Saat ada jam pelajaran sesuai [Jadwal Guru](AI-dan-Administrasi#jadwal-guru), muncul tombol **Mulai Live Class**.
+
+## Kelas dan siswa
+
+**Membuat kelas:** **Kelas & Siswa** → **Kelas baru** → isi nama kelas → simpan. **Kode undangan** dibuat otomatis.
+
+**Memasukkan siswa ke kelas**, pilih salah satu:
+
+| Cara | Langkah |
+|---|---|
+| Kode undangan | Bagikan kode undangan. Siswa yang sudah punya akun memasukkannya di Beranda mereka |
+| Tambah siswa manual | Buka kelas → **Tambah siswa manual** → isi nama, username, dan password |
+| Unggah massal dari Excel | **Kelas & Siswa** → **Upload kelas & siswa** → unduh template `.xlsx` → isi nama kelas, nama siswa, username, password (boleh kosong, nanti dibuat otomatis) → unggah. Maksimal 300 baris sekali unggah. Kelas yang belum ada dibuat otomatis |
+
+Siswa yang dibuatkan akun login memakai **username**. Kalau mereka lupa password, buka kelas lalu pakai **Reset kata sandi**. Password baru hanya ditampilkan sekali, jadi langsung catat atau bagikan.
+
+Dari halaman kelas, kamu juga bisa membuat kode undangan baru, mengeluarkan siswa, melihat progres tiap siswa, dan membuka **Lihat sebagai siswa** (lihat [Siswa Uji](Peran-dan-Akun#siswa-uji-mode-siswa)).
+
+## Materi
+
+1. **Materi** → buat materi baru.
+2. Tulis isi materi di editor (format Markdown, ada tombol bantu), lalu sisipkan gambar, audio, atau video. Video juga bisa berupa tautan YouTube/Vimeo.
+3. Pilih kelas dan **tanggal terbit**. Materi yang tanggal terbitnya hari ini muncul di "Materi Hari Ini" siswa. Materi dengan tanggal yang akan datang belum terlihat oleh siswa.
+4. Gunakan **Pratinjau** untuk melihat tampilan siswa.
+
+> Ruang upload setiap guru dibatasi (bawaan 500 MB). Kalau penuh, hapus file yang tidak terpakai atau minta tambahan ruang ke Super Admin.
+
+## Bank Soal
+
+Kumpulan soal yang bisa dipakai ulang di banyak kuis, dikelompokkan per **TP / Topik**, kelas, dan semester.
+
+| Jenis soal | Keterangan |
+|---|---|
+| Pilihan ganda, isian, benar/salah | Bisa diberi gambar. Isian tanpa kunci jawaban dinilai manual |
+| Soal suara | Unggah klip audio, **atau** biarkan aplikasi membunyikan nada, interval, atau tempo |
+| Soal video | Siswa menonton video lalu menjawab |
+| Soal piano (MIDI) | Mode **melodi** (urutan nada) atau **akor** (urutan bebas). Bisa mengabaikan oktaf, dan bisa memutar contoh untuk latihan "dengar lalu ulangi" |
+
+Soal yang sudah pernah dijawab siswa tidak bisa dihapus, supaya nilai tidak hilang.
+
+## Kuis
+
+1. **Kuis** → buat kuis baru → pilih soal dari bank soal.
+2. Atur kelas, jadwal buka/tutup, **batas waktu**, **jumlah percobaan**, dan apakah siswa langsung melihat benar/salah per soal.
+3. Gunakan **Pratinjau** untuk mencoba kuis, lalu terbitkan.
+4. Buka kuis untuk melihat siapa yang sudah mengerjakan, jawaban tiap siswa, dan rekamannya. Soal yang perlu dinilai manual ditandai.
+
+## Materi Latihan dan Lagu Piano
+
+- **Materi Latihan**: lagu, lembar latihan, audio, atau video contoh yang muncul di halaman Latihan siswa di kelas yang dipilih. Ada rekap latihan per siswa.
+- **Lagu Piano**: lagu untuk mode "not jatuh" di Piano Virtual siswa. Tulis sendiri di **piano roll**, atau buat dengan AI dari teks perintah, foto partitur, atau file MIDI.
+
+## Nilai & Rapor
+
+- Rekap nilai dibuat otomatis dari hasil kuis. Nilai satu kuis = **percobaan terbaik** siswa (0–100).
+- Buka siswa untuk melihat jawaban, rekaman, dan progresnya. Nilai otomatis bisa diubah manual.
+- Unduh rekap sebagai **CSV**, atau cetak / simpan sebagai PDF lewat menu cetak browser.
+
+## Live Class
+
+Saat jam pelajaran (sesuai Jadwal Guru), klik **Mulai Live Class** di Dashboard. Halaman Live Class menampilkan:
+
+- Siswa yang **sedang online** dan materi yang sedang mereka buka.
+- Tombol **Bagikan materi sekarang** untuk membuka materi ke kelas saat itu juga.
+- Siapa saja yang **sudah** dan **belum** membuka materi yang dibagikan.
+
+Data diperbarui otomatis.
