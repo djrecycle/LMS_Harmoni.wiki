@@ -4,6 +4,8 @@ Super Admin adalah **guru pertama** yang mendaftar di sebuah instalasi. Selain s
 
 ## Kelola Guru
 
+![Halaman Kelola Guru](images/kelola-guru.png)
+
 ### Pengaturan pendaftaran
 
 | Pengaturan | Fungsi |
@@ -29,6 +31,8 @@ Periksa nama sekolah dan email sebelum menyetujui guru baru.
 
 ## Status Server
 
+![Halaman Status Server](images/status-server.png)
+
 Menampilkan kondisi VPS saat ini, diperbarui otomatis setiap 10 detik:
 
 - **CPU**, **RAM**, dan **Disk** dalam persen, dengan label **Normal** (di bawah 70%), **Sibuk** (70–90%), atau **Sangat sibuk** (di atas 90%).
@@ -38,6 +42,8 @@ Menampilkan kondisi VPS saat ini, diperbarui otomatis setiap 10 detik:
 Tombol **Bersihkan cache aplikasi** membuat semua halaman dibuat ulang dan mengosongkan folder cache Next.js. Tidak ada data yang hilang. Tombol ini berguna kalau tampilan terasa "nyangkut" setelah pembaruan.
 
 ## Pengunjung
+
+![Halaman Pengunjung](images/pengunjung.png)
 
 Menampilkan siapa yang sedang memakai situs:
 
