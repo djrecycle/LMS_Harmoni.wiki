@@ -58,6 +58,31 @@ Soal yang sudah pernah dijawab siswa tidak bisa dihapus, supaya nilai tidak hila
 - **Materi Latihan**: lagu, lembar latihan, audio, atau video contoh yang muncul di halaman Latihan siswa di kelas yang dipilih. Ada rekap latihan per siswa.
 - **Lagu Piano**: lagu untuk mode "not jatuh" di Piano Virtual siswa. Tulis sendiri di **piano roll**, atau buat dengan AI dari teks perintah, foto partitur, atau file MIDI.
 
+### Skor Siswa (per materi latihan)
+
+**Materi Latihan** → klik **Skor Siswa** di materi yang dipilih. Halaman ini menampilkan skor siswa saat memainkan lagu dari materi itu dalam mode **Bermain**:
+
+- Berapa siswa yang sudah bermain dan **rata-rata skor terbaik**.
+- Untuk setiap siswa: jumlah percobaan, skor **terbaik** dan **terakhir**, serta **Semua percobaan** (tempo, tanggal, dan jumlah kesalahan).
+- Kalau materi dibagikan ke beberapa kelas, skor bisa disaring per kelas.
+
+Hanya mode **Bermain** yang dinilai. Mode **Latihan** tidak dicatat.
+
+![Halaman Skor Siswa](images/skor-siswa.png)
+
+### Rekap praktik (per kelas)
+
+**Kelas & Siswa** → buka kelas → **Rekap praktik**. Satu baris untuk setiap siswa, dengan skor terbaik / terakhir per jenis latihan (Ritme, Interval, Akord, Main Lagu, dan lainnya) dan tanggal terakhir berlatih.
+
+- Pilih periode: **7**, **30**, atau **90 hari terakhir**, atau **Semua waktu**.
+- Klik **lagu** di bawah nama siswa untuk melihat skor tiap lagu.
+- Siswa yang belum berlatih ditandai **Belum mengerjakan praktik**.
+- **Unduh CSV** untuk mengolah rekap di Excel.
+
+Rekap ini mencakup menu Latihan, lagu Piano Virtual (mode Bermain), materi, dan materi latihan.
+
+![Halaman Rekap praktik](images/rekap-praktik.png)
+
 ## Nilai & Rapor
 
 - Rekap nilai dibuat otomatis dari hasil kuis. Nilai satu kuis = **percobaan terbaik** siswa (0–100).
