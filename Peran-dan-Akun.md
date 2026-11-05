@@ -5,7 +5,7 @@ Setiap akun punya satu peran. Peran menentukan menu dan halaman yang bisa dibuka
 | | Super Admin | Guru | Siswa |
 |---|:---:|:---:|:---:|
 | Jumlah | Satu orang | Banyak | Banyak |
-| Cara mendapat akun | Guru pertama yang mendaftar | Daftar sendiri, lalu disetujui Super Admin | Daftar sendiri, atau dibuatkan oleh guru |
+| Cara mendapat akun | Guru pertama yang mendaftar | Daftar sendiri, lalu disetujui Super Admin | Dibuatkan oleh guru (tidak bisa daftar sendiri) |
 | Kelas, materi, kuis, nilai | ✅ | ✅ | Hanya milik kelasnya |
 | Fitur AI | ✅ (bisa memakai AI server) | ✅ (memakai API key sendiri) | ❌ |
 | Batas ruang upload | Tanpa batas | Ada (bawaan 500 MB) | Hanya rekaman latihan |
@@ -26,12 +26,14 @@ Setiap akun punya satu peran. Peran menentukan menu dan halaman yang bisa dibuka
 
 ## Siswa
 
-Ada dua jenis akun siswa, yang fiturnya sama persis:
+Siswa **tidak bisa mendaftar sendiri**. Akunnya dibuat oleh guru (manual atau unggah Excel) dan langsung masuk ke kelas.
 
 | Jenis | Dibuat oleh | Login dengan | Lupa password |
 |---|---|---|---|
-| Akun email | Siswa sendiri lewat halaman Daftar | Email + password | Bisa reset lewat email |
 | Akun username | Guru (manual atau unggah Excel) | Username + password | Minta guru mereset password |
+| Akun email (lama) | Siswa sendiri, sebelum pendaftaran siswa ditutup | Email + password | Bisa reset lewat email |
+
+Kedua jenis akun punya fitur yang sama persis.
 
 Siswa hanya melihat materi yang **sudah terbit** di kelasnya, kuis kelasnya, serta nilai dan rekamannya sendiri. Siswa tidak punya fitur AI.
 

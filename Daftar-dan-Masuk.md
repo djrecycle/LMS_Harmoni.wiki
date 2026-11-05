@@ -1,24 +1,24 @@
 # Daftar dan Masuk
 
-## Mendaftar akun
+## Mendaftar sebagai guru
 
-Buka halaman **Daftar** (`/register`), atau klik **Daftar** di halaman depan.
+Pendaftaran **hanya untuk guru**. Siswa tidak mendaftar sendiri (lihat [Akun siswa](#akun-siswa)).
+
+Buka halaman **Daftar** (`/register`), atau klik **Daftar sebagai guru** di halaman depan.
 
 > 🎬 Mau lihat prosesnya langsung? Tonton [Tutorial: Daftar sebagai Guru](Tutorial-Daftar-Guru).
 
 ![Halaman Daftar untuk guru](images/daftar-guru.png)
 
-1. Pilih peran: **Siswa** (belajar & latihan) atau **Guru** (mengelola kelas).
-2. Isi **nama lengkap**, **email**, dan **password** (minimal 8 karakter), lalu ulangi password.
-3. Khusus guru:
-   - Isi **nama sekolah**, misalnya "SMP Negeri 1 Surabaya".
-   - Kalau server memakai **kode pendaftaran guru**, isi kodenya. Kode ini didapat dari pengelola aplikasi.
+1. Isi **nama lengkap** dan **nama sekolah** (wajib), misalnya "SMP Negeri 1 Surabaya".
+2. Isi **email** dan **password** (minimal 8 karakter), lalu ulangi password.
+3. Kalau server memakai **kode pendaftaran guru**, isi kodenya. Kode ini didapat dari pengelola aplikasi.
 4. Centang persetujuan **Syarat dan Ketentuan** serta **Kebijakan Privasi**.
 5. Klik **Buat akun**.
 
-Siswa langsung bisa memakai aplikasi. Guru harus menunggu persetujuan Super Admin (lihat [Status akun guru](#status-akun-guru)).
+Akun guru baru harus menunggu persetujuan Super Admin (lihat [Status akun guru](#status-akun-guru)).
 
-> Pendaftaran guru bisa **ditutup** oleh Super Admin, atau **penuh** kalau jumlah guru sudah mencapai batas. Siswa tetap bisa mendaftar seperti biasa.
+> Pendaftaran guru bisa **ditutup** oleh Super Admin, atau **penuh** kalau jumlah guru sudah mencapai batas.
 
 ### Daftar dengan Google (khusus guru)
 
@@ -26,15 +26,26 @@ Kalau tombol **Lanjut dengan Google** (halaman Masuk) atau **Daftar sebagai guru
 
 - Akun Google **selalu** menjadi akun guru yang menunggu persetujuan.
 - Setelah masuk, guru diminta mengisi **nama sekolah** dulu. Halaman guru tidak bisa dibuka sebelum nama sekolah diisi, walaupun akunnya sudah disetujui.
-- Siswa **tidak bisa** memakai Google. Siswa mendaftar dengan email atau dibuatkan akun oleh guru.
+- Siswa **tidak bisa** memakai Google.
 
 ![Halaman isi nama sekolah setelah daftar dengan Google](images/isi-sekolah.png)
+
+## Akun siswa
+
+Siswa **tidak bisa mendaftar sendiri**. Akun siswa dibuat oleh **guru**, lalu siswa langsung masuk ke kelas itu:
+
+- **Tambah siswa manual** di halaman kelas, atau
+- **Unggah massal dari Excel** di **Kelas & Siswa → Upload kelas & siswa**.
+
+Guru memberikan **username** dan **password** kepada siswa. Siswa lalu masuk lewat halaman Masuk. Caranya ada di [Panduan Guru](Panduan-Guru#kelas-dan-siswa).
+
+> Akun siswa lama yang dulu mendaftar sendiri dengan email tetap bisa dipakai seperti biasa, termasuk reset password lewat email.
 
 ## Masuk (login)
 
 Buka halaman **Masuk** (`/login`):
 
-- Kolom pertama bisa diisi **email** atau **username**. Username dipakai oleh siswa yang akunnya dibuatkan guru.
+- Kolom pertama bisa diisi **email** atau **username**. Siswa memakai username yang diberikan guru.
 - Isi password, lalu klik **Masuk**.
 - Guru masuk ke **Dashboard Guru**, siswa masuk ke **Beranda Siswa**.
 

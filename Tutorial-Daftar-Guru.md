@@ -1,12 +1,12 @@
 # Tutorial: Mendaftar sebagai Guru
 
-Rekaman layar langkah demi langkah, dari guru mendaftar sampai siap memakai AI. Penjelasan lengkap setiap langkah ada di [Daftar dan Masuk](Daftar-dan-Masuk).
+Rekaman layar langkah demi langkah, dari guru mendaftar sampai siap memakai AI. Pendaftaran hanya untuk guru; akun siswa dibuat oleh guru. Penjelasan lengkap setiap langkah ada di [Daftar dan Masuk](Daftar-dan-Masuk).
 
 > Rekaman diputar sedikit lebih cepat dari aslinya. Contoh akun di rekaman adalah akun uji.
 
 ## 1. Guru mendaftar
 
-Klik **Daftar** di halaman depan, pilih **Guru**, lalu isi nama lengkap, **nama sekolah** (wajib), email, dan password. Centang persetujuan Syarat dan Ketentuan, lalu klik **Buat akun**. Akun baru menunggu persetujuan Super Admin.
+Klik **Daftar sebagai guru** di halaman depan, lalu isi nama lengkap, **nama sekolah** (wajib), email, dan password. Centang persetujuan Syarat dan Ketentuan, lalu klik **Buat akun**. Akun baru menunggu persetujuan Super Admin.
 
 ![Guru mendaftar](images/tutorial-1-daftar.gif)
 

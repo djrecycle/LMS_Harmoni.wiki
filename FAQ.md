@@ -8,8 +8,11 @@ Akun guru harus disetujui Super Admin dulu. Selama menunggu, yang tampil adalah 
 **Tidak ada pilihan untuk daftar sebagai guru, atau muncul pesan pendaftaran ditutup/penuh.**
 Super Admin menutup pendaftaran guru atau jumlah guru sudah mencapai batas. Hubungi pengelola aplikasi.
 
+**Siswa tidak menemukan cara mendaftar.**
+Memang begitu. Siswa tidak bisa mendaftar sendiri. Akun siswa dibuat oleh guru, lalu guru memberikan username dan password. Lihat [Akun siswa](Daftar-dan-Masuk#akun-siswa).
+
 **Siswa tidak bisa login dengan Google.**
-Memang begitu. Login Google hanya untuk guru. Siswa memakai email atau username + password.
+Memang begitu. Login Google hanya untuk guru. Siswa memakai username (atau email, untuk akun lama) + password.
 
 **Email reset password tidak datang.**
 Cek folder Spam. Kalau tetap tidak ada, server mungkin belum memasang SMTP (pengiriman email), sehingga tautan reset hanya tercatat di log server. Siswa dengan akun username harus minta guru mereset password.

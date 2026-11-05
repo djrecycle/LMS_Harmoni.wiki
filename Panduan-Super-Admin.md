@@ -10,7 +10,7 @@ Super Admin adalah **guru pertama** yang mendaftar di sebuah instalasi. Selain s
 
 | Pengaturan | Fungsi |
 |---|---|
-| **Pendaftaran guru** (Buka/Tutup) | Kalau ditutup, tidak ada guru baru yang bisa mendaftar. Siswa tetap bisa mendaftar |
+| **Pendaftaran guru** (Buka/Tutup) | Kalau ditutup, tidak ada guru baru yang bisa mendaftar. Akun siswa tetap dibuat oleh guru seperti biasa |
 | **Jumlah guru maksimal** | Tidak termasuk Super Admin. Guru yang menunggu dan dinonaktifkan ikut dihitung. Bawaan: 20 |
 | **Ruang upload per guru (MB)** | Batas file gambar, audio, dan video per guru. Bawaan: 500 MB. Bisa diubah per guru |
 

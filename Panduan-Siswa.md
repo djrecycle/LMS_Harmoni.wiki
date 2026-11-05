@@ -4,7 +4,9 @@ Menu siswa: **Beranda**, **Materi**, **Kuis**, **Latihan**, **Nilai Saya**, dan 
 
 ## Bergabung ke kelas
 
-Kalau akunmu dibuatkan guru, kamu sudah otomatis masuk kelas. Kalau mendaftar sendiri:
+Akun siswa dibuat oleh guru. Minta **username** dan **password** ke gurumu, lalu masuk lewat halaman **Masuk**. Kamu sudah otomatis tergabung di kelas yang dibuatkan guru.
+
+Untuk bergabung ke **kelas lain**:
 
 1. Minta **kode undangan kelas** ke guru, misalnya `MUSIK7A`.
 2. Buka **Beranda**, ketik kodenya di kolom kode kelas, lalu klik **Gabung**.
