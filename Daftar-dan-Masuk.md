@@ -4,6 +4,8 @@
 
 Buka halaman **Daftar** (`/register`), atau klik **Daftar** di halaman depan.
 
+> 🎬 Mau lihat prosesnya langsung? Tonton [Tutorial: Daftar sebagai Guru](Tutorial-Daftar-Guru).
+
 ![Halaman Daftar untuk guru](images/daftar-guru.png)
 
 1. Pilih peran: **Siswa** (belajar & latihan) atau **Guru** (mengelola kelas).

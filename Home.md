@@ -10,6 +10,7 @@ Selamat datang di panduan pemakaian **Harmoni Kelas Musik**, LMS khusus pelajara
 |---|---|
 | [Peran dan Akun](Peran-dan-Akun) | Perbedaan Super Admin, Guru, Siswa, dan Siswa Uji |
 | [Daftar dan Masuk](Daftar-dan-Masuk) | Mendaftar, login, login Google, lupa password, status akun guru |
+| [Tutorial: Daftar sebagai Guru](Tutorial-Daftar-Guru) | Rekaman layar: guru mendaftar, disetujui Super Admin, masuk, dan mengatur AI |
 | [Panduan Siswa](Panduan-Siswa) | Bergabung ke kelas, membaca materi, kuis, latihan alat musik, nilai |
 | [Panduan Guru](Panduan-Guru) | Kelas dan siswa, materi, bank soal, kuis, latihan, nilai, kelas live |
 | [AI dan Administrasi Guru](AI-dan-Administrasi) | Pengaturan AI, Generator AI, Perangkat Ajar, jadwal, jurnal, kalender |
