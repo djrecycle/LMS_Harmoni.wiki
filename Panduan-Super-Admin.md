@@ -57,4 +57,6 @@ Data pengunjung hanya disimpan di memori server, jadi **mulai dari nol lagi seti
 
 ## Pengaturan AI Super Admin
 
+![Halaman Pengaturan AI Super Admin](images/pengaturan-ai-admin.png)
+
 Di **Pengaturan AI**, Super Admin mengatur AI milik server: penyedia bawaan (termasuk Claude Code dan Ollama kalau terpasang), API key server, model, dan batas pemakaian harian. Pengaturan ini hanya berlaku untuk Super Admin. Guru lain memakai key masing-masing.

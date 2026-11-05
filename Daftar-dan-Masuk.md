@@ -4,6 +4,8 @@
 
 Buka halaman **Daftar** (`/register`), atau klik **Daftar** di halaman depan.
 
+![Halaman Daftar untuk guru](images/daftar-guru.png)
+
 1. Pilih peran: **Siswa** (belajar & latihan) atau **Guru** (mengelola kelas).
 2. Isi **nama lengkap**, **email**, dan **password** (minimal 8 karakter), lalu ulangi password.
 3. Khusus guru:
@@ -50,6 +52,8 @@ Kalau email tidak datang, cek folder Spam. Kalau tetap tidak ada, mungkin server
 ## Status akun guru
 
 Setelah mendaftar, guru melihat halaman status akun sampai akunnya bisa dipakai:
+
+![Halaman status akun: menunggu persetujuan](images/status-akun.png)
 
 | Status | Arti | Yang perlu dilakukan |
 |---|---|---|

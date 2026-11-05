@@ -6,6 +6,8 @@ Fitur AI hanya untuk guru. Semua fitur lain tetap bisa dipakai tanpa AI.
 
 Sebelum memakai AI, setiap guru memasukkan **API key miliknya sendiri** di menu **Pengaturan AI**. Biaya pemakaian AI ditagihkan ke akun guru di penyedia tersebut.
 
+![Halaman Pengaturan AI untuk guru](images/pengaturan-ai-guru.png)
+
 | Penyedia | Cara mendapat key | Catatan |
 |---|---|---|
 | **Gemini** (Google) | Buat di [aistudio.google.com/apikey](https://aistudio.google.com/apikey) | Ada **kuota gratis**, cocok untuk mulai |
