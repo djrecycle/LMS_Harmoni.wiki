@@ -23,8 +23,10 @@ Siswa langsung bisa memakai aplikasi. Guru harus menunggu persetujuan Super Admi
 Kalau tombol **Lanjut dengan Google** (halaman Masuk) atau **Daftar sebagai guru dengan Google** (halaman Daftar) tampil, guru bisa mendaftar memakai akun Google tanpa membuat password.
 
 - Akun Google **selalu** menjadi akun guru yang menunggu persetujuan.
-- Setelah masuk, guru diminta mengisi **nama sekolah**.
+- Setelah masuk, guru diminta mengisi **nama sekolah** dulu. Halaman guru tidak bisa dibuka sebelum nama sekolah diisi, walaupun akunnya sudah disetujui.
 - Siswa **tidak bisa** memakai Google. Siswa mendaftar dengan email atau dibuatkan akun oleh guru.
+
+![Halaman isi nama sekolah setelah daftar dengan Google](images/isi-sekolah.png)
 
 ## Masuk (login)
 
