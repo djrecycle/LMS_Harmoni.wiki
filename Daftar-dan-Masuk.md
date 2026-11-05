@@ -6,7 +6,7 @@ Pendaftaran **hanya untuk guru**. Siswa tidak mendaftar sendiri (lihat [Akun sis
 
 Buka halaman **Daftar** (`/register`), atau klik **Daftar sebagai guru** di halaman depan.
 
-> 🎬 Mau lihat prosesnya langsung? Tonton [Tutorial: Daftar sebagai Guru](Tutorial-Daftar-Guru).
+> 🎬 Mau lihat prosesnya langsung? Tonton [Tutorial Guru](Tutorial-Guru).
 
 ![Halaman Daftar untuk guru](images/daftar-guru.png)
 

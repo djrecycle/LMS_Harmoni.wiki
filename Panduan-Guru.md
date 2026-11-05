@@ -2,6 +2,8 @@
 
 Menu guru: **Dashboard**, **Kelas & Siswa**, **Materi**, **Bank Soal**, **Kuis**, **Materi Latihan**, **Lagu Piano**, **Generator AI**, **Perangkat Ajar**, **Jadwal Guru**, **Jurnal Guru**, **Kalender Pendidikan**, **Profil**, dan **Pengaturan AI**.
 
+> 🎬 Lebih suka menonton? Lihat [Tutorial Guru](Tutorial-Guru).
+
 Akun guru baru harus disetujui Super Admin dulu. Lihat [Status akun guru](Daftar-dan-Masuk#status-akun-guru).
 
 ## Dashboard
