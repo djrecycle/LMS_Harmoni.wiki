@@ -42,6 +42,9 @@ Masukkan API key di menu **Pengaturan AI**, lalu klik **Tes koneksi**. Lihat [Pe
 **AI berhenti dengan pesan batas harian.**
 Setiap guru punya batas pemakaian AI per hari. Coba lagi besok. Kalau kuota gratis Gemini habis, pesan errornya akan menjelaskan alasannya.
 
+**Kisi-kisi atau soal ujian dari AI tidak lengkap.**
+Biasanya koneksi ke penyedia AI sempat terputus atau AI sedang sibuk. Klik **Tulis soal** lagi: hanya baris yang masih kosong yang diisi. Untuk kisi-kisi yang kurang barisnya, tambahkan baris sendiri atau klik **Buat ulang kisi-kisi**.
+
 **Perangkat Ajar lama sekali.**
 Satu dokumen butuh 1–3 menit dan dikerjakan di latar belakang. Halaman boleh ditinggal. Kalau lebih dari 20 menit masih "diproses", dokumen ditandai gagal dan jatah AI dikembalikan.
 
@@ -50,10 +53,24 @@ Satu dokumen butuh 1–3 menit dan dikerjakan di latar belakang. Halaman boleh d
 **Muncul pesan "Ruang upload penuh".**
 Hapus file yang tidak terpakai (materi atau materi latihan lama), atau minta tambahan ruang ke Super Admin. Video sebaiknya diunggah ke YouTube, lalu tautannya ditempel di materi.
 
+## Ujian
+
+**Gambar notasi di soal ujian belum muncul.**
+Gambar notasi dibuat oleh browser di halaman ujian. Buka halaman ujiannya dan tunggu sampai pesan "Menggambar notasi…" selesai. Kalau ada notasi yang gagal digambar, buka soalnya lewat **Ubah soal** dan perbaiki notasinya di pratinjau.
+
+**Ujian tidak bisa diterbitkan.**
+Lihat kotak **Belum siap diterbitkan** di tab Unduh & terbitkan. Penyebabnya: masih ada baris kisi-kisi tanpa soal, ada soal bertanda **"Soal ini perlu gambar"** yang belum diunggah gambarnya, atau jumlah bobot bentuk soal yang berisi soal bukan 100%.
+
+**Bagaimana memakai file soal di aplikasi CBT sekolah?**
+Unduh **Soal format upload CBT .docx** dari tab Unduh & terbitkan, lalu upload file itu di menu impor soal aplikasi CBT. Formatnya mengikuti template upload (tabel JENIS 1–5, kunci bertanda `v`), dan gambar soal sudah ada di dalamnya. Untuk Isian Singkat, hanya jawaban pertama yang ditulis di kolom JAWABAN.
+
 ## Nilai
 
 **Nilai kuis siswa belum muncul.**
-Kuis yang berisi soal isian tanpa kunci jawaban menunggu dinilai manual oleh guru.
+Kuis yang berisi soal isian tanpa kunci jawaban atau soal uraian menunggu dinilai manual oleh guru.
+
+**Kenapa nilai soal PG Kompleks atau Menjodohkan tidak penuh padahal sebagian benar?**
+Kedua bentuk soal ini memakai **skor parsial**. PG Kompleks: setiap centang benar menambah bagian nilai, centang salah menguranginya. Menjodohkan: setiap pernyataan yang benar mendapat bagiannya. Nilai penuh hanya kalau semuanya benar.
 
 **Siswa mengerjakan kuis dua kali, nilai mana yang dipakai?**
 Nilai terbaik.

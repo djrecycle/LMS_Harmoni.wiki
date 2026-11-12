@@ -1,6 +1,6 @@
 # Panduan Guru
 
-Menu guru: **Dashboard**, **Kelas & Siswa**, **Materi**, **Bank Soal**, **Kuis**, **Materi Latihan**, **Lagu Piano**, **Generator AI**, **Perangkat Ajar**, **Jadwal Guru**, **Jurnal Guru**, **Kalender Pendidikan**, **Profil**, dan **Pengaturan AI**.
+Menu guru: **Dashboard**, **Kelas & Siswa**, **Materi**, **Bank Soal**, **Kuis**, **Ujian**, **Materi Latihan**, **Lagu Piano**, **Generator AI**, **Perangkat Ajar**, **Jadwal Guru**, **Jurnal Guru**, **Kalender Pendidikan**, **Profil**, dan **Pengaturan AI**.
 
 > 🎬 Lebih suka menonton? Lihat [Tutorial Guru](Tutorial-Guru).
 
@@ -42,9 +42,14 @@ Kumpulan soal yang bisa dipakai ulang di banyak kuis, dikelompokkan per **TP / T
 | Jenis soal | Keterangan |
 |---|---|
 | Pilihan ganda, isian, benar/salah | Bisa diberi gambar. Isian tanpa kunci jawaban dinilai manual |
+| Pilihan ganda kompleks | Beberapa pilihan bisa benar; siswa mencentang semuanya. Skor **parsial**: centang benar menambah, centang salah mengurangi |
+| Menjodohkan | Pernyataan (baris) dijodohkan dengan jawaban (kolom). Tombol **Benar / Salah** dan **Ya / Tidak** mengisi kolom untuk soal tabel B/S atau Ya/Tidak. Skor parsial per pernyataan |
+| Uraian / Essai | Siswa menulis jawaban panjang, selalu dinilai guru. Contoh jawaban / pedoman penskoran bisa diisi |
 | Soal suara | Unggah klip audio, **atau** biarkan aplikasi membunyikan nada, interval, atau tempo |
 | Soal video | Siswa menonton video lalu menjawab |
 | Soal piano (MIDI) | Mode **melodi** (urutan nada) atau **akor** (urutan bebas). Bisa mengabaikan oktaf, dan bisa memutar contoh untuk latihan "dengar lalu ulangi" |
+
+**Gambar soal** bisa diunggah dari file, atau dibuat dari **notasi** (not balok / not angka) yang ditulis sebagai teks, dengan pratinjau langsung lalu **Jadikan gambar soal**. Cara penulisannya ada di halaman [Ujian](Ujian#soal-bergambar-not-balok-dan-not-angka). Soal juga bisa diberi **Level kognitif** (C1–C6).
 
 Soal yang sudah pernah dijawab siswa tidak bisa dihapus, supaya nilai tidak hilang.
 
@@ -54,6 +59,10 @@ Soal yang sudah pernah dijawab siswa tidak bisa dihapus, supaya nilai tidak hila
 2. Atur kelas, jadwal buka/tutup, **batas waktu**, **jumlah percobaan**, dan apakah siswa langsung melihat benar/salah per soal.
 3. Gunakan **Pratinjau** untuk mencoba kuis, lalu terbitkan.
 4. Buka kuis untuk melihat siapa yang sudah mengerjakan, jawaban tiap siswa, dan rekamannya. Soal yang perlu dinilai manual ditandai.
+
+## Ujian
+
+Untuk ujian sekolah (PSAT, PSAS, PTS) dengan kisi-kisi, bobot per bentuk soal, soal bergambar notasi, dan file upload CBT, pakai menu **Ujian**. Panduan lengkapnya ada di halaman [Ujian](Ujian).
 
 ## Materi Latihan dan Lagu Piano
 
@@ -88,6 +97,7 @@ Rekap ini mencakup menu Latihan, lagu Piano Virtual (mode Bermain), materi, dan 
 ## Nilai & Rapor
 
 - Rekap nilai dibuat otomatis dari hasil kuis. Nilai satu kuis = **percobaan terbaik** siswa (0–100).
+- Untuk ujian yang diterbitkan dari menu **Ujian**, nilainya mengikuti **bobot** setiap bentuk soal. Lihat [Ujian](Ujian#jalankan-ujian-online).
 - Buka siswa untuk melihat jawaban, rekaman, dan progresnya. Nilai otomatis bisa diubah manual.
 - Unduh rekap sebagai **CSV**, atau cetak / simpan sebagai PDF lewat menu cetak browser.
 

@@ -40,7 +40,7 @@ Siswa tidak mendaftar sendiri. Buatkan akunnya dengan **Tambah siswa manual**: i
 
 ### 3. Bank Soal
 
-**Bank Soal → Soal baru** → pilih jenis soal. Ada 6 jenis: Pilihan Ganda, Isian, Benar/Salah, Soal Suara, Soal Video, dan MIDI Piano (dijawab dengan tuts piano). Tulis soal, isi pilihan, tandai **jawaban yang benar**, isi **TP / Topik**, lalu **Simpan ke bank soal**. Soal bisa dipakai ulang di banyak kuis.
+**Bank Soal → Soal baru** → pilih jenis soal. Ada 9 jenis: Pilihan Ganda, Pilihan Ganda Kompleks, Menjodohkan, Isian, Uraian/Essai, Benar/Salah, Soal Suara, Soal Video, dan MIDI Piano (dijawab dengan tuts piano). (Video di bawah direkam sebelum PG Kompleks, Menjodohkan, dan Uraian ditambahkan.) Tulis soal, isi pilihan, tandai **jawaban yang benar**, isi **TP / Topik**, lalu **Simpan ke bank soal**. Soal bisa dipakai ulang di banyak kuis.
 
 ![Membuat soal di bank soal](images/guru-5-bank-soal.gif)
 
@@ -60,6 +60,7 @@ Menu lain yang bisa dipakai:
 |---|---|
 | **Materi Latihan** | Lagu, lembar latihan, audio, atau video contoh untuk latihan siswa |
 | **Lagu Piano** | Lagu "not jatuh" untuk Piano Virtual siswa, ditulis di piano roll atau dibuat AI |
+| **Ujian** | Pilih CP/TP dan bobot soal, AI membuat kisi-kisi dan soal (bisa bergambar not balok/not angka), unduh file upload CBT atau jalankan online. Lihat [Ujian](Ujian) |
 | **Generator AI** | Draf soal dan materi dari AI, diperiksa dulu sebelum disimpan |
 | **Perangkat Ajar** | CP–TP–ATP, Modul Ajar, dan LKPD dari AI, siap diunduh sebagai Word |
 | **Jadwal Guru** | Jadwal mengajar mingguan; saat jam pelajaran muncul tombol **Mulai Live Class** |

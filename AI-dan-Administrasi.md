@@ -24,6 +24,10 @@ Key disimpan **terenkripsi** dan tidak pernah ditampilkan lagi, hanya 4 karakter
 
 > Super Admin bisa memakai AI yang terpasang di server (Claude Code atau Ollama) tanpa key pribadi.
 
+## Ujian
+
+Di menu **Ujian**, AI menyusun **kisi-kisi** dari TP yang dipilih, menulis **soal** untuk setiap baris kisi-kisi, dan memilah soal yang perlu **gambar not balok / not angka** lalu menuliskannya agar digambar aplikasi. Panduan lengkap ada di halaman [Ujian](Ujian).
+
 ## Generator AI
 
 AI membuatkan **draf soal** dan **draf materi/ringkasan**. Hasilnya bisa diperiksa dan diubah dulu sebelum disimpan ke Bank Soal atau Materi. Hasil AI ditulis dalam bahasa tampilan yang sedang dipakai.

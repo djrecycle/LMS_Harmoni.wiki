@@ -24,13 +24,18 @@ Kamu bisa bergabung ke lebih dari satu kelas.
 
 1. Buka **Kuis**, pilih kuis, lalu mulai.
 2. Jenis soal:
-   - **Pilihan ganda**, **isian**, dan **benar/salah** (kadang dengan gambar).
+   - **Pilihan ganda**, **isian**, dan **benar/salah** (kadang dengan gambar, misalnya not balok atau not angka).
+   - **Pilihan ganda kompleks**: jawaban benar bisa lebih dari satu. Centang semua yang benar. Setiap centang benar menambah nilai, tetapi centang salah menguranginya.
+   - **Menjodohkan**: pilih jawaban yang cocok untuk setiap pernyataan, atau tekan **Benar/Salah** (**Ya/Tidak**) di setiap baris. Setiap baris yang benar mendapat nilai.
+   - **Uraian**: tulis jawabanmu sendiri. Soal ini dinilai guru.
    - **Soal suara/video**: putar dulu suaranya atau videonya, lalu jawab.
    - **Soal piano**: jawab dengan menekan tuts piano di layar, keyboard komputer, atau keyboard MIDI. Ada soal melodi (urutan nada) dan soal akor (nada dibunyikan bersamaan).
 3. Kalau kuis memakai **waktu**, sisa waktu terlihat di layar. Waktu tetap berjalan walaupun halaman ditutup.
 4. Klik kirim di akhir kuis untuk melihat hasil. Pembahasan lengkap baru muncul setelah kuis dikirim.
 
-Kalau guru mengizinkan beberapa percobaan, yang dihitung adalah **nilai terbaikmu**. Soal isian tanpa kunci jawaban dinilai guru secara manual, jadi nilainya bisa muncul belakangan.
+Kalau guru mengizinkan beberapa percobaan, yang dihitung adalah **nilai terbaikmu**. Soal isian tanpa kunci jawaban dan soal uraian dinilai guru secara manual, jadi nilainya bisa muncul belakangan.
+
+**Ujian** dari guru juga muncul di menu **Kuis**. Ujian hanya bisa dikerjakan satu kali, dan nilai serta pembahasannya baru terlihat setelah dikumpulkan.
 
 ## Latihan alat musik
 
